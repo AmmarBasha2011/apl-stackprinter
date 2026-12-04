@@ -1,0 +1,20 @@
+{
+  "name": "stackprinter",
+  "package": "stackprinter",
+  "version": "1.0.0",
+  "title": "مكتبة stackprinter — مكتبة stackprinter للغة APL للغة APL",
+  "description": "مكتبة stackprinter للغة APL. كلمات عربية للغة APL تلف حزمة stackprinter.",
+  "entry": "stackprinter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stackprinter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stackprinter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stackprinter"
+}
