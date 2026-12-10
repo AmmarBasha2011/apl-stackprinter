@@ -3,7 +3,7 @@
  "package": "stackprinter",
  "version": "1.0.0",
  "title": "مكتبة stackprinter للغة APL",
- "description": "مكتبة stackprinter للغة APL. كلمات عربية للغة APL تلف حزمة stackprinter.",
+ "description": "عرض تتبّع الأخطاء مع قيم المتغيّرات بأسماء عربية: التلوين والاقتطاع.",
  "entry": "stackprinter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
